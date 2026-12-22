@@ -1,0 +1,10 @@
+﻿  Source.c
+C:\Users\Артем\Desktop\Учеба\Программирование\Apps\Lab_16\Lab_16\Source.c(70,9): warning C4098: NumberOne: функция типа "void", возвращающая значение
+C:\Users\Артем\Desktop\Учеба\Программирование\Apps\Lab_16\Lab_16\Source.c(76,9): warning C4098: NumberOne: функция типа "void", возвращающая значение
+C:\Users\Артем\Desktop\Учеба\Программирование\Apps\Lab_16\Lab_16\Source.c(89,9): warning C4098: NumberOne: функция типа "void", возвращающая значение
+C:\Users\Артем\Desktop\Учеба\Программирование\Apps\Lab_16\Lab_16\Source.c(144,25): warning C4013: time: нет определения; предполагается "extern" с возвратом типа "int"
+C:\Users\Артем\Desktop\Учеба\Программирование\Apps\Lab_16\Lab_16\Source.c(150,9): warning C4098: NumberTwo: функция типа "void", возвращающая значение
+C:\Users\Артем\Desktop\Учеба\Программирование\Apps\Lab_16\Lab_16\Source.c(156,9): warning C4098: NumberTwo: функция типа "void", возвращающая значение
+C:\Users\Артем\Desktop\Учеба\Программирование\Apps\Lab_16\Lab_16\Source.c(185,9): warning C4098: NumberTwo: функция типа "void", возвращающая значение
+C:\Users\Артем\Desktop\Учеба\Программирование\Apps\Lab_16\Lab_16\Source.c(262,9): warning C4098: HomeWork: функция типа "void", возвращающая значение
+  Lab_16.vcxproj -> C:\Users\Артем\Desktop\Учеба\Программирование\Apps\Lab_16\x64\Debug\Lab_16.exe
